@@ -1,5 +1,5 @@
 services:
-    app:
+    app:ietf-tools/datatracker:main.
         environment:
             EDITOR_VSCODE: 1
         volumes:
@@ -18,4 +18,4 @@ services:
             - '9001'
 
 volumes:
-    datatracker-vscode-ext:
+    datatracker-vscode-ext:Přijato: z smtpclient.apple (203-96-137-199.dsl-dynamic.connections.net.nz. [203.96.137.199
